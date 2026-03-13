@@ -1,0 +1,501 @@
+years_experience,education_level,age,job_title,salary
+2,Bachelor's,28,Product Manager,31538
+15,Bachelor's,38,Business Analyst,79070
+6,Bachelor's,31,Data Scientist,57650
+4,Master's,26,Marketing Manager,61302
+0,Bachelor's,26,HR Specialist,36228
+0,High School,24,Data Scientist,25000
+0,Master's,22,Marketing Manager,43205
+10,Master's,36,HR Specialist,84751
+4,Master's,28,Data Scientist,53648
+6,Master's,31,Marketing Manager,72749
+0,Bachelor's,25,Data Scientist,49229
+17,Bachelor's,37,Data Scientist,82840
+8,Master's,29,HR Specialist,67145
+1,Master's,22,Data Scientist,58677
+1,High School,24,Data Scientist,30872
+1,High School,27,HR Specialist,25000
+1,Bachelor's,23,Business Analyst,44013
+3,Master's,24,Software Engineer,59639
+2,PhD,22,Financial Analyst,66023
+1,High School,25,Project Manager,36108
+4,Bachelor's,25,Product Manager,48735
+0,Bachelor's,26,Project Manager,43425
+1,PhD,22,Project Manager,69035
+2,Master's,28,Marketing Manager,57723
+3,Master's,23,Software Engineer,56794
+7,Bachelor's,33,Marketing Manager,52131
+1,Bachelor's,22,Software Engineer,37086
+3,Bachelor's,27,HR Specialist,47788
+4,High School,29,HR Specialist,38000
+0,Master's,22,Financial Analyst,39436
+4,Master's,30,Software Engineer,77270
+0,PhD,25,Data Scientist,54575
+0,PhD,26,Business Analyst,67835
+14,Bachelor's,38,Financial Analyst,75199
+16,Master's,42,Financial Analyst,90044
+8,Master's,28,Data Scientist,64410
+1,Master's,23,Business Analyst,56553
+0,Bachelor's,22,Marketing Manager,29068
+5,Bachelor's,27,Business Analyst,44186
+2,High School,28,Marketing Manager,42023
+0,PhD,24,HR Specialist,57134
+3,Bachelor's,24,Project Manager,47402
+0,Bachelor's,26,HR Specialist,33636
+12,Bachelor's,37,HR Specialist,79001
+1,Bachelor's,24,Project Manager,52398
+5,Bachelor's,31,Business Analyst,49108
+1,High School,23,Financial Analyst,25000
+3,Bachelor's,24,Business Analyst,57416
+3,Bachelor's,25,Marketing Manager,52866
+1,Master's,22,Data Scientist,47542
+17,Bachelor's,43,Marketing Manager,82185
+7,Master's,27,Data Scientist,63157
+14,Bachelor's,39,HR Specialist,85563
+11,Bachelor's,37,Project Manager,69021
+4,Master's,26,HR Specialist,49351
+12,Bachelor's,35,Software Engineer,69619
+0,High School,23,Business Analyst,28344
+1,High School,25,Data Scientist,25000
+0,Master's,22,Marketing Manager,49152
+1,Bachelor's,23,Project Manager,40759
+2,Master's,26,Data Scientist,47182
+1,Bachelor's,23,Marketing Manager,48866
+8,High School,29,Business Analyst,52090
+2,High School,28,HR Specialist,36063
+1,Bachelor's,27,Business Analyst,41623
+3,Bachelor's,26,Product Manager,47952
+0,Bachelor's,26,Software Engineer,42947
+8,Bachelor's,34,Product Manager,61460
+0,Master's,22,Project Manager,50434
+21,Bachelor's,44,Data Scientist,90359
+7,Bachelor's,31,Project Manager,43012
+1,Master's,26,HR Specialist,58603
+0,Bachelor's,22,Marketing Manager,39106
+8,Bachelor's,32,Business Analyst,59696
+6,Master's,27,Product Manager,75194
+6,Master's,26,Financial Analyst,77583
+7,High School,31,Product Manager,45758
+0,Master's,22,HR Specialist,47007
+2,Bachelor's,25,Product Manager,53622
+0,Bachelor's,25,HR Specialist,34778
+9,Bachelor's,30,Financial Analyst,59143
+4,PhD,30,Project Manager,68021
+2,Bachelor's,24,Business Analyst,42196
+0,Bachelor's,22,Data Scientist,36397
+1,Bachelor's,22,Marketing Manager,39557
+1,Bachelor's,26,Data Scientist,37524
+6,High School,28,Project Manager,52659
+5,High School,31,Marketing Manager,48971
+10,High School,34,Product Manager,65143
+3,High School,27,Financial Analyst,35804
+0,High School,22,Financial Analyst,35426
+6,Bachelor's,28,Software Engineer,55656
+7,High School,29,Project Manager,46050
+4,Bachelor's,30,Project Manager,57305
+7,Master's,32,Business Analyst,63954
+3,Bachelor's,26,Data Scientist,45142
+3,Bachelor's,27,Project Manager,37058
+2,High School,27,Project Manager,29687
+0,High School,22,Product Manager,29710
+0,High School,24,Product Manager,38389
+0,High School,25,Marketing Manager,32001
+5,Bachelor's,29,HR Specialist,47331
+1,High School,24,HR Specialist,41018
+3,High School,23,Software Engineer,34487
+11,High School,34,HR Specialist,51563
+1,Bachelor's,27,Business Analyst,45211
+2,Bachelor's,22,Software Engineer,37534
+7,Bachelor's,28,Marketing Manager,70981
+1,Bachelor's,26,Product Manager,39461
+0,Bachelor's,22,HR Specialist,37433
+1,High School,27,Data Scientist,34086
+0,Master's,26,Product Manager,51924
+13,Bachelor's,36,Financial Analyst,82248
+8,High School,32,Business Analyst,58006
+5,Master's,25,Product Manager,55638
+10,Master's,35,Business Analyst,79596
+8,High School,28,Business Analyst,52366
+1,Bachelor's,23,Business Analyst,42354
+11,Master's,35,Marketing Manager,76236
+3,Master's,28,Business Analyst,54077
+8,High School,33,Business Analyst,50500
+11,Bachelor's,32,Financial Analyst,73142
+1,Bachelor's,24,Data Scientist,39994
+0,Bachelor's,22,Software Engineer,37694
+1,Bachelor's,26,Project Manager,32460
+2,Bachelor's,26,Financial Analyst,46451
+8,Bachelor's,28,Software Engineer,58512
+9,Master's,29,Business Analyst,71174
+0,High School,24,Data Scientist,28170
+3,Bachelor's,28,Product Manager,56459
+2,Master's,28,Data Scientist,46029
+1,Master's,22,Financial Analyst,55649
+0,Bachelor's,26,Business Analyst,46074
+2,Bachelor's,22,Data Scientist,25000
+14,High School,34,HR Specialist,68273
+1,Bachelor's,24,Data Scientist,40404
+3,Bachelor's,26,Business Analyst,49030
+6,Bachelor's,28,Marketing Manager,52144
+2,Bachelor's,23,HR Specialist,50325
+17,Bachelor's,41,Data Scientist,86026
+16,High School,40,Project Manager,71912
+1,Bachelor's,25,Project Manager,39112
+3,Bachelor's,25,Data Scientist,59090
+1,Bachelor's,24,Marketing Manager,36785
+1,High School,26,Product Manager,44428
+0,Master's,26,Business Analyst,57787
+4,Bachelor's,30,Project Manager,44415
+3,Bachelor's,28,Product Manager,44900
+0,Master's,22,Data Scientist,40072
+1,Bachelor's,26,Financial Analyst,43064
+11,High School,35,Product Manager,59640
+1,Bachelor's,22,HR Specialist,41909
+0,Bachelor's,22,Software Engineer,42772
+3,Master's,29,Project Manager,63705
+21,Bachelor's,44,Data Scientist,102170
+1,High School,24,Financial Analyst,34488
+5,Bachelor's,27,Business Analyst,45023
+7,Bachelor's,30,Financial Analyst,58714
+1,Bachelor's,25,Marketing Manager,42564
+6,Bachelor's,32,HR Specialist,52982
+2,Bachelor's,27,Data Scientist,38368
+5,PhD,29,Business Analyst,73963
+5,Bachelor's,27,Marketing Manager,51547
+3,Bachelor's,27,Marketing Manager,46177
+0,High School,25,Data Scientist,29777
+9,High School,30,HR Specialist,55630
+1,Bachelor's,23,Product Manager,36573
+1,High School,22,Product Manager,29731
+0,High School,22,Marketing Manager,25991
+4,Bachelor's,25,Product Manager,57511
+5,High School,25,Software Engineer,44141
+0,Master's,22,Marketing Manager,51341
+3,High School,24,Marketing Manager,33910
+1,Bachelor's,23,Business Analyst,31952
+5,Bachelor's,30,Product Manager,53140
+0,PhD,24,HR Specialist,57774
+5,High School,29,Marketing Manager,39581
+2,Bachelor's,27,Financial Analyst,46733
+13,PhD,39,HR Specialist,88582
+0,Master's,26,Software Engineer,44978
+2,Master's,22,Business Analyst,51725
+0,Bachelor's,22,Data Scientist,41056
+12,High School,34,HR Specialist,65279
+10,Bachelor's,33,Marketing Manager,68058
+1,Master's,22,Software Engineer,54452
+5,Bachelor's,25,Project Manager,48108
+8,Bachelor's,32,Software Engineer,59052
+4,Bachelor's,26,Software Engineer,47920
+3,Master's,24,Business Analyst,56723
+1,High School,23,Data Scientist,29261
+0,Bachelor's,22,Project Manager,40369
+11,Bachelor's,32,Product Manager,70963
+11,Bachelor's,36,Product Manager,72483
+5,Bachelor's,25,HR Specialist,46302
+2,High School,24,Software Engineer,37406
+2,Bachelor's,24,Financial Analyst,36926
+6,Bachelor's,31,Business Analyst,56529
+11,Bachelor's,35,Financial Analyst,65397
+10,High School,34,Business Analyst,66421
+7,Bachelor's,33,Product Manager,58411
+5,Bachelor's,25,HR Specialist,57066
+0,High School,22,HR Specialist,39454
+0,Bachelor's,23,HR Specialist,34402
+11,High School,36,Project Manager,65870
+4,High School,28,Data Scientist,32969
+0,PhD,22,Project Manager,55350
+0,Bachelor's,22,Marketing Manager,47941
+5,Master's,25,Marketing Manager,57257
+0,Bachelor's,22,Financial Analyst,36015
+0,Bachelor's,22,Data Scientist,37657
+3,Master's,26,Product Manager,65018
+5,Bachelor's,29,Data Scientist,55276
+5,Bachelor's,25,Business Analyst,47849
+1,Bachelor's,23,Marketing Manager,48915
+6,Bachelor's,26,Software Engineer,41064
+1,Master's,22,Software Engineer,62032
+1,Master's,24,Product Manager,56154
+6,PhD,27,Business Analyst,82792
+5,High School,25,Financial Analyst,34030
+9,Master's,35,Project Manager,76934
+5,Master's,25,Business Analyst,62684
+4,High School,28,Software Engineer,32220
+0,High School,22,Software Engineer,25000
+2,Master's,24,Financial Analyst,55800
+1,Bachelor's,22,Marketing Manager,46316
+1,Master's,24,Business Analyst,57635
+18,High School,44,Business Analyst,75485
+2,Master's,27,Software Engineer,55389
+11,Bachelor's,33,Project Manager,61781
+4,High School,28,Product Manager,49111
+7,High School,28,HR Specialist,49710
+3,Master's,24,Product Manager,60807
+4,Bachelor's,29,Business Analyst,52351
+3,Bachelor's,27,Product Manager,55652
+1,Bachelor's,24,Software Engineer,37159
+6,Master's,30,Software Engineer,66174
+1,Bachelor's,24,Financial Analyst,41416
+0,Master's,24,Business Analyst,56970
+5,Bachelor's,29,Financial Analyst,47759
+0,Bachelor's,22,Business Analyst,46446
+14,Bachelor's,35,HR Specialist,76137
+15,Bachelor's,39,HR Specialist,81200
+12,Master's,37,Marketing Manager,80871
+2,Bachelor's,26,Business Analyst,51193
+0,Bachelor's,22,Project Manager,41482
+13,Master's,34,Product Manager,71376
+2,Bachelor's,24,Business Analyst,47930
+17,Bachelor's,38,Data Scientist,88678
+16,Master's,38,Marketing Manager,95294
+9,Bachelor's,33,Data Scientist,56615
+1,High School,25,Software Engineer,27698
+2,Master's,22,HR Specialist,48669
+9,Bachelor's,34,Product Manager,62904
+1,Bachelor's,23,Business Analyst,36598
+0,High School,23,Data Scientist,25000
+4,Master's,24,Product Manager,67088
+13,Bachelor's,35,Software Engineer,81679
+5,Bachelor's,27,HR Specialist,51414
+4,Master's,24,Project Manager,58612
+0,Master's,24,Marketing Manager,39942
+4,High School,26,Product Manager,47578
+23,Bachelor's,47,Product Manager,95851
+0,Bachelor's,22,Project Manager,40614
+3,Master's,27,Product Manager,41842
+10,High School,31,Software Engineer,60965
+6,Bachelor's,29,Software Engineer,50701
+5,Master's,31,Project Manager,55952
+6,Master's,28,Marketing Manager,63927
+2,Bachelor's,27,Business Analyst,42432
+1,Master's,24,Data Scientist,57165
+8,High School,34,Business Analyst,49738
+8,Master's,32,Product Manager,75669
+10,High School,32,Data Scientist,62275
+12,Bachelor's,36,Financial Analyst,74833
+3,Master's,24,Project Manager,56509
+3,High School,23,Project Manager,46474
+8,Bachelor's,30,Marketing Manager,55315
+5,Master's,31,Data Scientist,62403
+6,Master's,32,Software Engineer,63007
+7,Bachelor's,28,Data Scientist,66813
+11,Bachelor's,32,Product Manager,75296
+2,Bachelor's,24,Software Engineer,40994
+2,Bachelor's,26,HR Specialist,38384
+0,Bachelor's,25,HR Specialist,42249
+4,High School,30,Financial Analyst,33327
+0,Master's,26,HR Specialist,58120
+3,Bachelor's,24,Project Manager,45544
+3,Bachelor's,26,Data Scientist,46382
+1,Bachelor's,22,HR Specialist,35450
+4,Master's,29,Business Analyst,57691
+0,High School,24,Marketing Manager,36612
+0,Bachelor's,24,Business Analyst,38740
+8,Bachelor's,31,HR Specialist,64224
+2,Bachelor's,28,Financial Analyst,41541
+0,High School,22,Marketing Manager,36658
+3,Master's,27,Product Manager,56542
+7,Master's,32,Business Analyst,69339
+1,Bachelor's,23,Financial Analyst,47678
+4,Bachelor's,24,Data Scientist,48594
+0,Master's,22,Data Scientist,53094
+0,Master's,22,Business Analyst,42602
+3,High School,29,HR Specialist,42963
+3,Bachelor's,24,Financial Analyst,46692
+5,Bachelor's,28,Data Scientist,53264
+6,Bachelor's,30,Product Manager,57071
+18,Master's,40,Software Engineer,91317
+3,Master's,28,HR Specialist,60465
+1,Master's,23,Financial Analyst,46726
+7,Bachelor's,32,Product Manager,63362
+1,High School,27,Financial Analyst,41697
+2,PhD,23,Marketing Manager,55564
+0,Master's,22,Product Manager,42972
+0,High School,22,HR Specialist,26143
+16,Master's,42,Marketing Manager,85738
+9,Master's,32,HR Specialist,67086
+5,Bachelor's,28,Data Scientist,54261
+2,Bachelor's,28,Software Engineer,51756
+0,Bachelor's,25,HR Specialist,42195
+0,High School,24,HR Specialist,27708
+1,Bachelor's,25,Data Scientist,45886
+3,Master's,28,Project Manager,47323
+6,High School,29,Data Scientist,39677
+5,Bachelor's,28,Marketing Manager,39713
+1,Bachelor's,24,Data Scientist,34767
+15,Bachelor's,36,Data Scientist,78817
+6,Master's,29,Software Engineer,75074
+4,Bachelor's,26,Data Scientist,33709
+4,Bachelor's,24,Financial Analyst,47063
+2,Master's,25,HR Specialist,59164
+1,Bachelor's,26,Financial Analyst,45995
+2,Bachelor's,22,Software Engineer,50981
+7,Bachelor's,28,Business Analyst,61163
+0,High School,25,Project Manager,31275
+0,High School,22,Financial Analyst,25000
+0,Bachelor's,25,Software Engineer,31520
+0,Bachelor's,22,Marketing Manager,30942
+9,Master's,31,Business Analyst,73855
+6,Bachelor's,27,Software Engineer,55292
+3,Bachelor's,24,Software Engineer,48599
+0,Bachelor's,25,Project Manager,36073
+3,High School,29,HR Specialist,32734
+3,Bachelor's,27,Financial Analyst,50274
+0,High School,23,Marketing Manager,27602
+2,PhD,25,Product Manager,56572
+2,High School,24,Financial Analyst,30120
+4,Bachelor's,26,Product Manager,46332
+5,High School,28,Software Engineer,41031
+0,PhD,24,Data Scientist,54315
+2,Bachelor's,25,Marketing Manager,47235
+4,Bachelor's,30,Business Analyst,57569
+3,High School,27,Data Scientist,40075
+9,Master's,31,Data Scientist,72899
+5,Bachelor's,25,Financial Analyst,57650
+0,Master's,25,Marketing Manager,54631
+0,Bachelor's,26,HR Specialist,34786
+5,High School,31,Software Engineer,53479
+0,High School,22,Software Engineer,25883
+4,Bachelor's,26,Software Engineer,52971
+14,Bachelor's,35,Software Engineer,77372
+4,High School,30,Financial Analyst,28290
+2,Master's,23,Product Manager,45437
+5,Bachelor's,26,Software Engineer,49789
+3,Bachelor's,28,Product Manager,48170
+3,Bachelor's,24,Product Manager,48701
+14,Bachelor's,38,HR Specialist,79783
+2,Bachelor's,25,Software Engineer,44301
+16,High School,36,Project Manager,74655
+11,High School,33,Business Analyst,58328
+1,Master's,25,Data Scientist,46098
+0,Master's,22,Product Manager,49883
+0,Bachelor's,26,Marketing Manager,40953
+0,Bachelor's,26,Marketing Manager,42936
+0,Bachelor's,26,Business Analyst,39418
+5,Bachelor's,29,Marketing Manager,54901
+0,High School,24,Project Manager,32132
+1,High School,23,Marketing Manager,38926
+9,Master's,32,Data Scientist,77842
+0,Bachelor's,22,Data Scientist,36074
+8,High School,34,Product Manager,56686
+1,Bachelor's,26,Software Engineer,35533
+0,Bachelor's,23,HR Specialist,36944
+5,Bachelor's,30,Project Manager,56798
+4,High School,26,Product Manager,48099
+10,High School,32,Project Manager,60016
+6,Master's,28,Software Engineer,70254
+8,High School,28,Financial Analyst,50944
+1,Bachelor's,26,Marketing Manager,40785
+0,Bachelor's,23,Marketing Manager,39942
+6,High School,29,HR Specialist,51261
+8,Bachelor's,32,Software Engineer,50291
+23,Master's,47,Product Manager,119110
+2,Master's,28,HR Specialist,57165
+2,Master's,26,Software Engineer,53360
+7,Bachelor's,29,Business Analyst,45295
+2,Bachelor's,25,Data Scientist,45032
+13,Bachelor's,38,HR Specialist,72079
+9,Bachelor's,31,HR Specialist,57050
+2,Master's,22,Product Manager,47689
+6,High School,30,Project Manager,47550
+7,High School,29,Business Analyst,45926
+0,Bachelor's,22,Product Manager,40846
+11,High School,31,Software Engineer,55131
+3,High School,24,Software Engineer,40514
+8,Bachelor's,31,Software Engineer,70188
+1,Bachelor's,26,Financial Analyst,43656
+11,Master's,37,Software Engineer,76851
+2,Master's,23,Project Manager,55691
+0,Bachelor's,24,Business Analyst,41381
+11,Bachelor's,33,Marketing Manager,65235
+0,Bachelor's,22,Data Scientist,36554
+1,Bachelor's,22,Project Manager,41433
+14,Bachelor's,37,Project Manager,77690
+15,Bachelor's,36,Financial Analyst,86809
+4,Bachelor's,30,Marketing Manager,52885
+4,Bachelor's,27,Marketing Manager,41606
+2,Bachelor's,24,Data Scientist,36752
+1,Bachelor's,24,Data Scientist,40709
+1,Master's,26,Marketing Manager,52145
+5,Master's,25,Software Engineer,58844
+6,High School,26,Project Manager,51217
+7,Master's,31,Product Manager,68539
+7,Bachelor's,31,Data Scientist,60457
+0,Master's,26,Financial Analyst,56142
+3,Master's,25,Financial Analyst,49152
+0,Bachelor's,25,Data Scientist,39110
+3,High School,24,Marketing Manager,38387
+2,Bachelor's,25,Business Analyst,52099
+10,Bachelor's,36,Product Manager,53751
+2,Bachelor's,24,Product Manager,36007
+0,Bachelor's,24,Data Scientist,40228
+0,High School,23,Software Engineer,36343
+7,Master's,31,Business Analyst,69251
+4,PhD,27,Product Manager,63976
+0,Bachelor's,22,Data Scientist,44920
+0,High School,22,Financial Analyst,25000
+6,Bachelor's,29,Product Manager,63574
+0,High School,25,HR Specialist,27179
+8,Master's,34,Business Analyst,72610
+6,High School,26,Business Analyst,48134
+0,Bachelor's,25,HR Specialist,31964
+0,Bachelor's,25,Project Manager,44039
+21,Bachelor's,47,Financial Analyst,93238
+2,Bachelor's,22,HR Specialist,46801
+2,Master's,27,Marketing Manager,59861
+8,Bachelor's,31,Marketing Manager,54160
+14,High School,37,Data Scientist,69110
+21,High School,44,Business Analyst,94031
+6,Master's,26,Project Manager,60586
+2,Master's,27,Project Manager,58222
+0,Bachelor's,22,Product Manager,30275
+7,Bachelor's,30,Product Manager,62075
+4,Bachelor's,30,HR Specialist,42221
+2,High School,27,Project Manager,39301
+11,Master's,36,HR Specialist,80767
+0,Bachelor's,24,Financial Analyst,46997
+3,Bachelor's,27,HR Specialist,54280
+0,Bachelor's,22,Product Manager,38314
+3,High School,25,Business Analyst,35679
+0,High School,24,HR Specialist,38403
+0,Master's,22,Software Engineer,44598
+0,High School,24,Business Analyst,39647
+5,Bachelor's,26,Project Manager,38197
+6,Bachelor's,31,Project Manager,68134
+4,Bachelor's,25,HR Specialist,51242
+16,Bachelor's,41,Business Analyst,77959
+2,Bachelor's,28,Product Manager,46135
+1,Master's,27,Product Manager,57985
+10,Bachelor's,35,Marketing Manager,66781
+1,Bachelor's,23,Project Manager,35206
+16,Bachelor's,40,Data Scientist,78425
+0,Bachelor's,22,Marketing Manager,43117
+17,Master's,37,Product Manager,97822
+0,Master's,23,Business Analyst,45746
+11,Bachelor's,36,Financial Analyst,77557
+3,High School,23,Product Manager,42335
+24,Bachelor's,46,Business Analyst,108444
+0,Bachelor's,25,Marketing Manager,37679
+4,High School,26,Project Manager,37817
+17,Bachelor's,37,Product Manager,75335
+3,Bachelor's,23,HR Specialist,42898
+4,Bachelor's,27,Business Analyst,52723
+5,Master's,25,Project Manager,62223
+3,High School,28,Financial Analyst,42241
+4,High School,30,Financial Analyst,47498
+4,Master's,29,Data Scientist,59287
+11,Bachelor's,36,Business Analyst,69818
+0,Bachelor's,23,Marketing Manager,32279
+1,Bachelor's,24,Data Scientist,40494
+15,Bachelor's,35,Data Scientist,85457
+11,Master's,32,Software Engineer,76830
+3,Master's,24,Product Manager,66528
+4,Bachelor's,27,Business Analyst,45987
+1,Bachelor's,22,Data Scientist,38402
+1,Bachelor's,22,Software Engineer,39511
+3,Bachelor's,23,Marketing Manager,47868
+2,High School,22,Project Manager,43249
+4,Master's,24,HR Specialist,63119
+0,High School,24,HR Specialist,36302
+18,PhD,43,Business Analyst,108571
+21,Bachelor's,41,Data Scientist,90910
